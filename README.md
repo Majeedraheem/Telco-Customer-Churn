@@ -31,7 +31,7 @@ Prioritize month-to-month customers for a retention pilot. Compare churn within 
 
 - [Feature distributions](All%20Features%20counts.png) and [payment method distribution](Payement%20Mothods%20Distrubtion.png)
 - [Monthly and total charges by churn status](Customers%20Monthy%20%26%20Total%20Charges%20by%20Churn%20Status%20%20.png) and [total charges for customers who churned](Total%20Charges%20for%20Customer%20who%20Churned.png)
-- Correlations for the [full sample](Correlation.png), [churned customers](Correlation%20fe.png), and [retained customers](Correlation%20fe_NO.png)
+- Correlations for the [full sample](Correlation.png), [engineered online-service features](Correlation%20fe.png), and [no-service features](Correlation%20fe_NO.png)
 
 ## Reproducibility and model status
 
