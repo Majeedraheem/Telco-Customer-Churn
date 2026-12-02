@@ -4,7 +4,7 @@
 
 [Explore the analysis notebook](churn.ipynb) · [View the source CSV](Telco-Customer-Churn.csv) · [Browse the project files](https://github.com/Majeedraheem/Telco-Customer-Churn/tree/main)
 
-## Key findings
+## What I found
 
 | Customer group | Customers who churned | Churn rate |
 | --- | ---: | ---: |
@@ -17,7 +17,7 @@ Churn rate is the share of customers marked `Churn = Yes` within a group. Counts
 
 ![Churn rates by customer and service feature](Churn%20Rates%20by%20Feature.png)
 
-## Retention recommendation
+## What action this supports
 
 Prioritize month-to-month customers for a retention pilot. Compare churn within tenure bands first, then test targeted outreach against a control group. Track churn outcomes and the cost of any incentive. The dataset shows associations among observed customer groups. A controlled test would help measure whether outreach changes retention.
 
@@ -27,13 +27,23 @@ Prioritize month-to-month customers for a retention pilot. Compare churn within 
 - Explored charge-based features and customer segments, and visualized how churn rates varied across groups.
 - Prototyped classification pipelines with scikit-learn. The notebook includes logistic regression, tree-based models, and an SVM experiment.
 
-## Original analysis graphics
+## Supporting charts
+
+### Customer payment methods
+
+![Number of customers by payment method](Payement%20Mothods%20Distrubtion.png)
+
+### Charges by churn status
+
+![Monthly and total charges by churn status](Customers%20Monthy%20%26%20Total%20Charges%20by%20Churn%20Status%20%20.png)
+
+## Additional graphics
 
 - [Feature distributions](All%20Features%20counts.png) and [payment method distribution](Payement%20Mothods%20Distrubtion.png)
 - [Monthly and total charges by churn status](Customers%20Monthy%20%26%20Total%20Charges%20by%20Churn%20Status%20%20.png) and [total charges for customers who churned](Total%20Charges%20for%20Customer%20who%20Churned.png)
 - Correlations for the [full sample](Correlation.png), [engineered online-service features](Correlation%20fe.png), and [no-service features](Correlation%20fe_NO.png)
 
-## Reproducibility and model status
+## How I verified it
 
 The dataset contains 7,043 unique customer IDs and 11 blank total-charge values. The descriptive churn figures above use all records because the contract, payment, and churn fields needed for those calculations are present.
 
